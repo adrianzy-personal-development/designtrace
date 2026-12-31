@@ -1,0 +1,1 @@
+import Link from 'next/link';import {Shell} from '@/components/Shell';export default function NotFound(){return <Shell><section className="card"><div className="eyebrow">404</div><h1>Not found.</h1><p>Route yang lo cari nggak ada.</p><Link className="go" style={{display:'grid',placeItems:'center',marginTop:16}} href="/">Back home</Link></section></Shell>}
